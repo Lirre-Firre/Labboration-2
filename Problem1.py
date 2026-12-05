@@ -6,7 +6,7 @@ import matplotlib.pyplot as plt
 ## Problem 1: Simulering av konfidensintervall
 
 # Parametrar
-n = 25              # Antal mätningar
+n = 25             # Antal mätningar
 mu = 2              # Väntevärdet
 sigma = 1           # Standardavvikelsen
 alpha = 0.05        # Ett minus konfidensgraden
@@ -49,4 +49,22 @@ plt.plot([mu, mu], [-1, m], 'g')
 
 plt.show()
 
-print("KLAR")
+
+## Slutsats:
+# Horisontella strecken visar konfidensintervallen och de tal mu som innehålls från de 25 körningar som gjorts
+# Det gröna vertikala strecket visar väntevärdet mu = 2
+
+# Antalet intervall som missar mu varierar från 3 - 9 st ungefär av de 100 körningar. 
+# Men i snitt verkar ungefär 95 av intervallen innehålla mu = 2 vilket är förväntat
+
+# Varierad parametet:       Resultat:
+# mu                        Ändrar vart intervallen befinner sig, resultatet verkar vara samma,
+#                           med avseense på konfidensgrad
+
+# sigma                     Ändrar längden på intervallen med mu som mittpunkt.
+
+# n                         Om den minskas så ökar variationen, intervallen blir längre och varierar mer
+#                           om n sätts till exempelvis 100 ligger de flesta värden vid mu +- sigma/2 
+
+# alpha                     Avgör i snitt hur många körningar i procent som missar väntevärdet 
+#                           Ökad alpha -> Minskad konfidensgrad              
