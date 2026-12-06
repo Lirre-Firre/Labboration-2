@@ -85,4 +85,7 @@ beta, beta_int = tools.regress(X, w)
 beta_0 = beta[0]  # Skattning av interceptet
 beta_1 = beta[1]  # Skattning av lutningen
 
-print(f"Skattad modell: w_k = {beta_0:.4f} + {beta_1:.4f} * x_k")
+print(f"Skattad modell: w_k = {beta_0:.4f} + {beta_1:.4f} * x_k") 
+
+#hej
+
