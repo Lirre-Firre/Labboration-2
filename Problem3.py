@@ -6,7 +6,25 @@ import matplotlib.pyplot as plt
 ## Problem 3: Konfidensintervall for Rayleighfordelning
 
 # Ladda data.
-y = np.loadtxt('wave_data.dat')
+y = np.loadtxt('data/wave_data.dat')
+
+n = len(y)
+
+# 1. Punktskattning (MK-skattning, bmk)
+est = np.mean(y) * np.sqrt(2 / np.pi)
+
+# 2. Konfidensintervall 
+alpha = 0.05  # 95% konfidensgrad
+lambda_alpha = stats.norm.ppf(1 - alpha / 2)    # Godkänt inom konfidensintervall
+
+# Standardavvikelsen för skattningen
+d = est * np.sqrt((4 / np.pi - 1) / n)
+
+lower_bound = est - lambda_alpha * d
+upper_bound = est + lambda_alpha * d
+
+print(f"Skattning (est): {est:.4f}")
+print(f"95% Konfidensintervall: [{lower_bound:.4f}, {upper_bound:.4f}]")
 
 # Plotta en bit av signalen samt histogrammet.
 plt.figure(figsize=(4, 8))
@@ -15,12 +33,6 @@ plt.plot(y[:100])
 plt.subplot(2, 1, 2)
 plt.hist(y, density=True)
 plt.show()
-
-est = 1    # Spara ML-skattning
-
-# Värden för ML-skattning
-lower_bound = 1
-upper_bound = 1
 
 ## Problem 3: Konfidensintervall (forts.)
 # Plotta histogrammet och skattningen.

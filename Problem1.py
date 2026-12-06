@@ -57,7 +57,7 @@ plt.show()
 # Antalet intervall som missar mu varierar från 3 - 9 st ungefär av de 100 körningar. 
 # Men i snitt verkar ungefär 95 av intervallen innehålla mu = 2 vilket är förväntat
 
-# Varierad parametet:       Resultat:
+# Varierad parameter:       Resultat:
 # mu                        Ändrar vart intervallen befinner sig, resultatet verkar vara samma,
 #                           med avseense på konfidensgrad
 

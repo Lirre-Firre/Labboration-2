@@ -36,3 +36,8 @@ plt.plot(x_grid, pdf, 'r')
 
 
 plt.show()                          # Visa plotten
+
+## Slutsats:
+
+# Skattningen ser bra ut, och max värdet ligger kring x = 4 vilket är rimligt 
+# eftersom det är parametern för Rayleigh-fördelningen

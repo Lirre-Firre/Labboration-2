@@ -13,7 +13,7 @@ import matplotlib.pyplot as plt
 
     # Från detta kan man lösa ut:
 
-    # bml = sqrt(1(2n) * sum(x^2)), där summan går över k = [1, n]
+    # bml = sqrt(1/(2n) * sum(x^2)), där summan går över k = [1, n]
 
     ## (a) MK-skattning (minsta-kvadrat) för b
 
@@ -26,7 +26,7 @@ import matplotlib.pyplot as plt
     # bmk = 1/n * sqrt(2/pi) * sum(x)          där summan går över k = [1, n]
 
     # Svar: 
-    # bml = sqrt(1(2n) * sum(x^2)), där summan går över k = [1, n]
+    # bml = sqrt(1/(2n) * sum(x^2)), där summan går över k = [1, n]
     # bmk = 1/n * sqrt(2/pi) * sum(x)          där summan går över k = [1, n]
 
 
@@ -38,13 +38,13 @@ import matplotlib.pyplot as plt
 
     # Eftersom det är en Rayleigh fördelning blir variansen:
     # V(X) = (2-pi/2)*b^2
-    # V(bmk) = ((4/pi -1)*b^2)/n
+    # V(bmk) = ((4/pi -1)*bmk^2)/n
 
     # Standardavvikelsen blir då
-    # D(bmk) = bmk*(sqrt((4/pi -1)*b^2)/n)
+    # D(bmk) = bmk*(sqrt((4/pi -1)*bmk^2)/n)
 
     # Konfidensintervallet kan då uppskattas med grad 1 - alpha:
-    # lb = (bmk - lambda * bmk*(sqrt((4/pi -1)*b^2)/n), bmk + lambda * bmk*(sqrt((4/pi -1)*b^2)/n))
+    # lb = (bmk - lambda * bmk*(sqrt((4/pi -1)*bmk^2)/n), bmk + lambda * bmk*(sqrt((4/pi -1)*bmk^2)/n))
     # Där lambda är kvantilen ur standardnormalfördelningen N(0,1)
 
 ### Uppgift 3
