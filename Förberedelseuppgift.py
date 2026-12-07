@@ -43,7 +43,7 @@ import matplotlib.pyplot as plt
     # Standardavvikelsen blir då
     # D(bmk) = bmk*(sqrt((4/pi -1)*bmk^2)/n)
 
-    # Konfidensintervallet kan då uppskattas med grad 1 - alpha:
+    # Konfidensintervallet kan då uppskattas med approximativa metoden (grad: 1 - alpha):
     # lb = (bmk - lambda * bmk*(sqrt((4/pi -1)*bmk^2)/n), bmk + lambda * bmk*(sqrt((4/pi -1)*bmk^2)/n))
     # Där lambda är kvantilen ur standardnormalfördelningen N(0,1)
 

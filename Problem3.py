@@ -38,7 +38,7 @@ plt.show()
 # Plotta histogrammet och skattningen.
 plt.figure()
 plt.hist(y, density=True)
-plt.plot(lower_bound, 0.6, 'g*', markersize=10)
+plt.plot(lower_bound, 0.6, 'r*', markersize=10)
 plt.plot(upper_bound, 0.6, 'g*', markersize=10)
 # Plotta täthetsfunktionen med den skattade parametern.
 x_grid = np.linspace(np.min(y), np.max(y), 60)

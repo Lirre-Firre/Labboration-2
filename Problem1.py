@@ -59,12 +59,14 @@ plt.show()
 
 # Varierad parameter:       Resultat:
 # mu                        Ändrar vart intervallen befinner sig, resultatet verkar vara samma,
-#                           med avseense på konfidensgrad
+#                           med avseende på konfidensgrad
 
-# sigma                     Ändrar längden på intervallen med mu som mittpunkt.
+# sigma                     Ändrar längden (avvikelsen) på intervallen med mu som mittpunkt. Lägre standaardavvikelse
+#                           ger tätare intervall
 
 # n                         Om den minskas så ökar variationen, intervallen blir längre och varierar mer
-#                           om n sätts till exempelvis 100 ligger de flesta värden vid mu +- sigma/2 
+#                           om n sätts till exempelvis 100 ligger de flesta värden vid mu +- sigma/2
+#                           större n -> mindre standardavvikelse 
 
 # alpha                     Avgör i snitt hur många körningar i procent som missar väntevärdet 
 #                           Ökad alpha -> Minskad konfidensgrad              
