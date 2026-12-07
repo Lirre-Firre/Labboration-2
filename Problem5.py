@@ -2,10 +2,10 @@ import numpy as np
 from scipy import stats
 import matplotlib.pyplot as plt
 
-# 1. Ladda data 
+# Ladda data 
 birth = np.loadtxt('data/birth.dat')
 
-# 2. Plocka ut de fyra variablerna 
+# Plocka ut de fyra variablerna 
 
 fodelsevikt = birth[:, 2]
 moderns_ålder = birth[:, 3]   
@@ -15,7 +15,7 @@ moderns_vikt  = birth[:, 14]
 variabler = [fodelsevikt, moderns_ålder, moderns_längd, moderns_vikt]
 namn = ["Barnets födelsevikt", "Moderns ålder", "Moderns längd", "Moderns vikt"]
 
-# 3. Rita 4 sannolikhetsplottar i en 2x2-figur
+# Rita 4 sannolikhetsplottar i en 2x2-figur
 plt.figure(figsize=(10, 8))
 
 for i in range(4):
